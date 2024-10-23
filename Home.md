@@ -1,0 +1,15 @@
+Welcome to the 22AM0XE-Assignments wiki!
+Welcome to the 22AM0XE-Assignments wiki! I’m Vishal S from the ISE department, and my registration number is 7376221SE157. In this course, I’ve acquired valuable skills in deploying Machine Learning models in the cloud using Kubernetes and Docker. I created a Docker image for my model, built it, uploaded it to Docker Hub, and hosted it on my localhost after pulling the image. I’ve also gained a lot of experience with GitHub. I’ll be sharing all the screenshots of my outputs below.
+![image](https://github.com/user-attachments/assets/40ede837-448c-4d7e-a83a-73801bb23c78)
+![image](https://github.com/user-attachments/assets/797c167e-bb0e-4a3d-b891-ae07b3319af3)
+![image](https://github.com/user-attachments/assets/f5d8e254-898c-438c-becc-c2a9f398a636)
+![image](https://github.com/user-attachments/assets/16cb8304-34fd-459c-9d79-23a56ee68d89)
+![image](https://github.com/user-attachments/assets/8b23c24b-7ab9-4a44-9550-77097b4f196f)
+![image](https://github.com/user-attachments/assets/72178801-2839-45e3-82c9-df54a5274b6e)
+![image](https://github.com/user-attachments/assets/d3b4e648-f388-4cb7-82dc-a1176eec222f)
+![image](https://github.com/user-attachments/assets/c03d8ba3-60f1-4caf-8c9a-00190879d250)
+![image](https://github.com/user-attachments/assets/720bd041-4eaf-434f-ab3f-9bbc4009827d)
+![image](https://github.com/user-attachments/assets/8857d043-ff73-4837-9d35-6639d035ccdf)
+![image](https://github.com/user-attachments/assets/0dff4c7e-9157-420a-adb9-bd9991c2138a)
+![image](https://github.com/user-attachments/assets/094d42d8-57ce-4e88-b285-e7e3841cf7ce)
+![image](https://github.com/user-attachments/assets/ce2f13cd-491b-459c-955f-18c595838b8a)
